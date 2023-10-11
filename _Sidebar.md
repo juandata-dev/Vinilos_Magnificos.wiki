@@ -1,6 +1,6 @@
 Inception
 * [Acuerdo de Trabajo](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/Acuerdo-de-Trabajo)
-* [Backlog de producto]()
+* [Backlog de producto](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/Backlog-de-producto)
 * [Tablero](https://github.com/users/juandata-dev/projects/3/views/1)
 * [Diseño UX/UI](UXUI)
 
