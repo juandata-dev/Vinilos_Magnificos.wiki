@@ -4,3 +4,16 @@
 | --- | --- | --- | --- | --- | --- |
 | [HU001](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU001) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los ábumes para escoger los que más me interesan | 5 | [Link]() | [Sprint 1]()|
 | [HU002](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU002) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |3 |[Link]() | [Sprint 1]()|
+| [HU003](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU003) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan |5 |[Link]() | [Sprint 2]()|
+| [HU004](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU004) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar información sobre el |3 | [Link]() |[Sprint 2]()|
+| [HU005](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU005) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | 5|[Link]() |[Sprint 2]()|
+| [HU006](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU006) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | 3|[Link]() |[Sprint 3]()|
+| [HU007](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU007) | Crear un album | Como coleccionista quiero agregar un album al listado | 3|[Link]() |[Sprint 3]()|
+| [HU008](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU008) | Asociar tracks con un album | Como coleccionista quiero agregar tracks a un album para actualizar el catalogo |3 | [Link]() | [Sprint 3]()|
+
+
+## Estimación PHU
+[Detalle Estimación PHU]()
+
+## Detalle de asignación de tareas a cada miembro del equipo
+[Tablero Detallado]()
