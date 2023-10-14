@@ -11,9 +11,5 @@
 | [HU007](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU007) | Crear un album | Como coleccionista quiero agregar un album al listado | 3|[Link](https://github.com/users/juandata-dev/projects/3/views/1?filterQuery=label%3Ahu007) |[Sprint 3](https://github.com/users/juandata-dev/projects/3/views/1?filterQuery=milestone%3A%22sprint+3%22)|
 | [HU008](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/HU008) | Asociar tracks con un album | Como coleccionista quiero agregar tracks a un album para actualizar el catalogo |3 | [Link](https://github.com/users/juandata-dev/projects/3/views/1?filterQuery=label%3Ahu008) | [Sprint 3](https://github.com/users/juandata-dev/projects/3/views/1?filterQuery=milestone%3A%22sprint+3%22)|
 
-
-## Estimación PHU
-[Detalle Estimación PHU]()
-
 ## Detalle de asignación de tareas a cada miembro del equipo
 [Tablero Detallado]()
