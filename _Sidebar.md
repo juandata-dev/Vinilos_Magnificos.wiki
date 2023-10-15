@@ -10,3 +10,6 @@ Sprint 1
 Sprint 2
 
 Sprint 3
+
+Otros
+* [Reuniones](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/reuniones)
