@@ -1,0 +1,1 @@
+[Enlace al mockup en Figma](https://www.figma.com/file/23w9gaYlyljqlUpTaSKwT2/vyniltunes?type=design&node-id=0%3A1&mode=design&t=8LvuZ5M8QxmbfgRE-1)
