@@ -4,6 +4,7 @@
 
 
 
-[Enlace del tablero Miro: ](https://miro.com/app/board/uXjVNVyls9Y=/) 
+[Enlace del tablero Miro ](https://miro.com/app/board/uXjVNVyls9Y=/) 
+
 Contraseña: Miso2023
 
