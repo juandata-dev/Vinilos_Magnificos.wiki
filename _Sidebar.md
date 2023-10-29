@@ -3,7 +3,7 @@ Inception
 * [Backlog de producto](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/Backlog-de-producto)
 * [Tablero](https://github.com/users/juandata-dev/projects/3/views/1)
 * [Diseño UX/UI](UXUI)
-* [Retrospectiva Inception](retro-sprint0)
+* [Retrospectiva Inception](Retrospectiva-Inception)
 
 
 Sprint 1
