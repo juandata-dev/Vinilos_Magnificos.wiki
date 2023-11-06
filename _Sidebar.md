@@ -9,7 +9,7 @@ Inception
 Sprint 1
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
 * [Estrategia de Pruebas ](https://github.com/juandata-dev/Vinilos_Magnificos/files/13262162/Estrategia.de.pruebas.pdf)
-* [Enlace del video de pruebas]()
+* [Video de pruebas manuales](Video-Prueba-Funcional)
 
 Sprint 2
 
