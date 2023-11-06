@@ -10,7 +10,7 @@ Sprint 1
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
 * [Estrategia de Pruebas ](https://github.com/juandata-dev/Vinilos_Magnificos/files/13262162/Estrategia.de.pruebas.pdf)
 * [Video de pruebas manuales](Video-Prueba-Funcional)
-* [APK Generado](/APK)
+* [APK Generado](APK)
 
 Sprint 2
 
