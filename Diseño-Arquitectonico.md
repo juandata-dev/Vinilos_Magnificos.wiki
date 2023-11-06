@@ -24,7 +24,7 @@ Los componentes clave de la aplicación son los siguientes:
 
 ### Backend
 - **Lenguaje de Programación:** Java/Kotlin.
-- **Servidor:** Se encuentra en la URL [[URL_DEL_BACKEND](http://miso.denkitronik.com:3000)http://miso.denkitronik.com:3000/].
+- **Servidor:** Se encuentra en la [URL](http://miso.denkitronik.com:3000)http://miso.denkitronik.com:3000/).
 - **APIs:** Utiliza servicios web RESTful para obtener información sobre álbumes y detalles específicos.
 
 ### Frontend (Android)
