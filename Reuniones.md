@@ -3,3 +3,4 @@
 * [Acta Reunión 2 - (16/10/2023)](https://uniandes.sharepoint.com/:w:/r/sites/maestriaciclo04_uniandes/Documentos%20compartidos/AplicacionesMoviles/Acta%20de%20Reunion%20Semana%202.docx?d=w02457bf745e64dcc97fe3515b2a34b30&csf=1&web=1&e=K8rEli)
 * [Acta Reunión 3 - (23/10/2023)](https://github.com/juandata-dev/Vinilos_Magnificos/files/13172285/ACTA.DE.REUNION.3.pdf)
 * [Acta Reunión 4 - (30/10/2023)](https://github.com/juandata-dev/Vinilos_Magnificos/files/13260098/ACTA.DE.REUNION.W4.pdf)
+* [Acta Reunión 5 - (06/11/2023)]()
