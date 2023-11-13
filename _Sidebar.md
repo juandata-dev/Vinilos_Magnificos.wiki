@@ -11,6 +11,7 @@ Sprint 1
 * [Estrategia de Pruebas ](https://github.com/juandata-dev/Vinilos_Magnificos/files/13262162/Estrategia.de.pruebas.pdf)
 * [Video de pruebas manuales](Video-Prueba-Funcional)
 * [APK Generado](APK)
+* [Retrospectiva Sprint 1](Retrospectiva-Sprint1)
 
 Sprint 2
 
