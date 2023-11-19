@@ -17,6 +17,7 @@ Sprint 1
 
 Sprint 2
 * [BurnDown Chart Sprint 2](BurnDown-Chart-Sprint-2)
+* [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
 
 Sprint 3
 
