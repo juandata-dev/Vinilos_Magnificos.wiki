@@ -16,7 +16,7 @@ Sprint 1
 
 
 Sprint 2
-* [BurnDown Chart Sprint 2](BurnDown Chart Sprint 2)
+* [BurnDown Chart Sprint 2](BurnDown-Chart-Sprint-2)
 
 Sprint 3
 
