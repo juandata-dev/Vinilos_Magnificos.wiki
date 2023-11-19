@@ -18,9 +18,6 @@ Sprint 1
 Sprint 2
 * [BurnDown Chart Sprint 2](BurnDown-Chart-Sprint-2)
 * [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
-  * [Album List and Details - No cache](Album-List-and-Details-No-cache)
-  * [Album List and Details - Full cache](Album-List-and-Details-Full-cache)
-  * [Album Detail Cache](Album-Detail-Cache)
 
 Sprint 3
 
