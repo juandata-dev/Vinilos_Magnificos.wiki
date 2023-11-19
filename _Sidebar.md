@@ -18,6 +18,7 @@ Sprint 1
 Sprint 2
 * [BurnDown Chart Sprint 2](BurnDown-Chart-Sprint-2)
 * [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
+* [Documento de Arquitectura](https://github.com/juandata-dev/Vinilos_Magnificos/files/13404794/Documento.de.Arquitectura.pdf)
 
 Sprint 3
 
