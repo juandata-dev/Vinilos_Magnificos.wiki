@@ -12,6 +12,8 @@ Sprint 1
 * [Video de pruebas manuales](Video-Prueba-Funcional)
 * [APK Generado](APK)
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+* [BurnDown Chart Sprint 1](BurnDownChart-Sprint-1)
+
 
 Sprint 2
 * [Burndown chart]()
