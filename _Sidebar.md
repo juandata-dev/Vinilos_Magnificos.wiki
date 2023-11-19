@@ -14,7 +14,7 @@ Sprint 1
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
 Sprint 2
-* [BurtDown Chart]()
+* [BurtDown Chart](BurtDown Chart)
 Sprint 3
 
 Otros
