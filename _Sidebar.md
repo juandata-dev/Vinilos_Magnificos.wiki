@@ -23,6 +23,7 @@ Sprint 2
 * [Linter Test](https://www.loom.com/share/7bf279a47fa146adbee09284ed29c0cc?sid=3cfd6750-3a8d-4506-9584-a42758c8060f)
 * [Estrategia de Pruebas Sprint 2](https://github.com/juandata-dev/Vinilos_Magnificos/files/13406349/Estrategia.de.Pruebas.Sprint.2.pdf)
 * [APK Generado](APK)
+* [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 
 Sprint 3
 
