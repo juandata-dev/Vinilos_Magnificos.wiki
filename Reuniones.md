@@ -6,3 +6,4 @@
 * [Acta Reunión 5 - (06/11/2023)](https://github.com/juandata-dev/Vinilos_Magnificos/files/13327276/ACTA.DE.REUNION.W5.pdf)
 * [Acta Reunión 6 - (13/11/2023)](https://github.com/juandata-dev/Vinilos_Magnificos/files/13403679/ACTA.DE.REUNION.W6.pdf)
 * [Acta Reunión 7 - (20/11/2023)](https://github.com/juandata-dev/Vinilos_Magnificos/files/13465410/ACTA.DE.REUNION.7.pdf)
+* [Acta Reunión 8 - (27/11/2023)](https://github.com/juandata-dev/Vinilos_Magnificos/files/13495497/ACTA.DE.REUNION.8.pdf)
