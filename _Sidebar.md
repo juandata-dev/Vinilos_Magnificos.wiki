@@ -26,7 +26,7 @@ Sprint 2
 * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 
 Sprint 3
-* [BurnDown Chart Sprint 2]()
+* [BurnDown Chart Sprint 3]()
 * [Diagrama de Arquitectura]()
 * [Velocidad del Equipo]()
 * [Estrategias de Pruebas]()
