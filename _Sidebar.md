@@ -27,5 +27,17 @@ Sprint 2
 
 Sprint 3
 
+* [Diagrama de Arquitectura]()
+* [Velocidad del Equipo]()
+* [Estrategias de Pruebas]()
+* [Micro-Optimizaciones-Código]()
+* [Optimizaciones]()
+* [Prácticas Para evitar ANRs]()
+* [Prácticas Para reducir el consumo de memoria]()
+* [Perfilamiento]()
+* [Resultados y Análisis de Pruebas]()
+* [Análisis de Accesibilidad]()
+
+
 Otros
 * [Reuniones](https://github.com/juandata-dev/Vinilos_Magnificos/wiki/reuniones)
