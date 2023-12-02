@@ -27,16 +27,16 @@ Sprint 2
 
 Sprint 3
 * [BurnDown Chart Sprint 3](BurnDown-Chart-Sprint-3)
-* [Diagrama de Arquitectura]()
-* [Velocidad del Equipo]()
-* [Estrategias de Pruebas]()
-* [Micro-Optimizaciones-Código]()
-* [Optimizaciones]()
-* [Prácticas Para evitar ANRs]()
-* [Prácticas Para reducir el consumo de memoria]()
-* [Perfilamiento]()
-* [Resultados y Análisis de Pruebas]()
-* [Análisis de Accesibilidad]()
+* [Diagrama de Arquitectura](Diagrama-de-Arquitectura)
+* [Velocidad del Equipo](Velocidad-del-Equipo)
+* [Estrategias de Pruebas](Estrategias-de-Pruebas)
+* [Micro Optimizaciones Código](Micro-Optimizaciones-Código)
+* [Optimizaciones](Optimizaciones)
+* [Prácticas Para evitar ANRs](Prácticas-Para-evitar-ANRs)
+* [Prácticas Para reducir el consumo de memoria](Prácticas-Para-reducir-el-consumo-de-memoria)
+* [Perfilamiento](Perfilamiento)
+* [Resultados y Análisis de Pruebas](Resultados-y-Análisis-de-Pruebas)
+* [Análisis de Accesibilidad](Análisis-de-Accesibilidad)
 
 
 Otros
