@@ -29,7 +29,7 @@ Sprint 3
 * [BurnDown Chart Sprint 3](BurnDown-Chart-Sprint-3)
 * [Diagrama de Arquitectura](Diagrama-de-Arquitectura)
 * [Velocidad del Equipo](Velocidad-del-Equipo)
-* [Estrategias de Pruebas](Estrategias-de-Pruebas)
+* [Estrategias de Pruebas Sprint 3](Estrategias-de-Pruebas-Sprint-3)
 * [Micro Optimizaciones Código](Micro-Optimizaciones-Código)
 * [Optimizaciones](Optimizaciones)
 * [Prácticas Para evitar ANRs](Prácticas-Para-evitar-ANRs)
