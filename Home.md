@@ -1,2 +1,1 @@
 
-TABLA DE PROGRESO.
