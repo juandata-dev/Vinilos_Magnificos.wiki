@@ -17,7 +17,7 @@ En el siguiente gráfico, se pueden observar las dos primeras historias de usuar
 
 ![image](https://github.com/juandata-dev/Vinilos_Magnificos/assets/123519429/5dab2c5f-36de-42f0-a22a-3487a6bf7466)
 
-
+![image](https://github.com/juandata-dev/Vinilos_Magnificos/assets/123519429/b36df9a0-fb00-42e1-afe7-40ec9f0e7e46)
 
 Basandonos en la información de los datos recolectados en los Sprints anteriores. Tenemos plena certeza que sin la modalidad de P2P, la velocidad para el tercer Sprint deberia ser de unos 15 PHU, esto nos indica que este valor es suficiente para poder desarrollar las últimas 3 HU del MVP y poder realizar actividades transversales, de ser necesario.
  
