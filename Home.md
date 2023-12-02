@@ -1,1 +1,2 @@
-Welcome to the Vinilos_Magnificos wiki!
+
+TABLA DE PROGRESO.
