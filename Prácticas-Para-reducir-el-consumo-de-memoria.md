@@ -11,4 +11,6 @@ Para la gestión de imágenes en el desarrollo de la aplicación, se seleccionó
 
 Hemos evitado también la creación de objetos innecesarios, como aquellos declarados dentro de bucles. Utilizamos Retrofit para obtener datos del servicio 
 
+![image](https://github.com/juandata-dev/Vinilos_Magnificos/assets/123519429/cec15a32-83a3-4388-b6fc-83ae7cbe6a6f)
+
 Respecto al ciclo utilizado originalmente para obtener los álbumes de un coleccionista, inicialmente se implementó con un forEach. Sin embargo, se decidió migrar a ciclos indexados, que resultan menos costosos en términos de procesamiento en comparación con los iteradores o los ciclos de tipo forEach.
