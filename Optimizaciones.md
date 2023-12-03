@@ -10,11 +10,7 @@ Decidimos almacenar datos específicamente al ingresar en el detalle de cada ele
 
 Cuando la información no se encuentra en el caché, se efectúa la correspondiente solicitud al servicio, guardando los datos en el _HashMap _para su uso futuro. Esto previene la necesidad de solicitar repetidamente la misma información al servicio, agilizando así el procesamiento de datos.
 
-No Utilización de SharedPreferences
-
-Contrario a lo inicialmente implementado, decidimos no emplear _SharedPreferences _ para almacenar información del collector. Este tipo de almacenamiento en disco se utiliza más adecuadamente para datos primitivos como (_enteros_, _booleanos_, _cadenas de texto_). Por ejemplo, para guardar un booleano que indica si un usuario está logueado, un ID de usuario o un token. Dada la complejidad de almacenar objetos en _SharedPreferences_, esta opción se descartó.
-
-Inicialmente, se serializó la clase Collector, pero al agregar propiedades como álbum, surgió la necesidad de serializar otras clases con la anotación @Serializable. No obstante, surgieron problemas con la serialización de datos de tipo Date. Se exploraron alternativas para importar estos datos desde otras bibliotecas, pero sin éxito.
+![image](https://github.com/juandata-dev/Vinilos_Magnificos/assets/123519429/4db02e43-3309-4def-8a12-97d69187e705)
 
 Con las optimizaciones implementadas, la aplicación se ha vuelto más robusta y rápida en el acceso a datos gracias al uso de caché y otras microoptimizaciones, así como prácticas de consumo eficiente de memoria.
 
