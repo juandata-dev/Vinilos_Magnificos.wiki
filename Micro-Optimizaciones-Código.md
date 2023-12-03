@@ -15,3 +15,5 @@ Tras identificar estos puntos, se efectuó un proceso de refactorización para m
 Se observó que ya no existían hallazgos en la categoría de Rendimiento de la aplicación, es decir, se eliminaron todos los errores y advertencias previamente identificados.
 
 Es importante destacar que, desde el inicio del desarrollo de la aplicación, se tuvieron en cuenta las buenas prácticas de programación. Esto fue crucial, ya que también se realizó una revisión minuciosa del código en busca de microoptimizaciones. Se constató que no había referencias indebidas a variables u objetos dentro de bucles, ni llamadas innecesarias en los ciclos de vida de los componentes de la aplicación.
+
+[Viedo de Micro optimización](https://www.loom.com/share/a1c81823579749519485a6bdd3d3e5d9?sid=ebdb76ce-109f-407f-a9a0-ec8b06eea356)
