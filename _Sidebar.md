@@ -35,7 +35,6 @@ Sprint 3
 * [Prácticas Para evitar ANRs](Prácticas-Para-evitar-ANRs)
 * [Prácticas Para reducir el consumo de memoria](Prácticas-Para-reducir-el-consumo-de-memoria)
 * [Perfilamiento](Perfilamiento)
-* [Resultados y Análisis de Pruebas](Resultados-y-Análisis-de-Pruebas)
 * [Análisis de Accesibilidad](Análisis-de-Accesibilidad)
 
 
