@@ -27,7 +27,7 @@ Sprint 2
 
 Sprint 3
 * [BurnDown Chart Sprint 3](BurnDown-Chart-Sprint-3)
-* [Diagrama de Arquitectura](Diagrama-de-Arquitectura)
+* [Diagrama de Arquitectura](https://github.com/juandata-dev/Vinilos_Magnificos/files/13537906/Documento.de.Arquitectura.Sprint3.pdf)
 * [Velocidad del Equipo](Velocidad-del-Equipo)
 * [Estrategias de Pruebas Sprint 3](Estrategias-de-Pruebas-Sprint-3)
 * [Micro Optimizaciones Código](Micro-Optimizaciones-Código)
