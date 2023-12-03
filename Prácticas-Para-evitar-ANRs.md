@@ -1,4 +1,6 @@
-**Implementación de Corrutinas**
+# Prácticas Para Evitar ANRs
+
+### Implementación de Corrutinas
 
 Un enfoque recomendado para prevenir los ANRs (Application Not Responding) en nuestra aplicación es asignar las tareas de solicitudes de red a operaciones asíncronas. Esto se logra mediante el uso de corrutinas en Kotlin, las cuales se empezaron a aplicar desde el Sprint anterior. 
 
