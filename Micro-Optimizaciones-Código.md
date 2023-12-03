@@ -8,7 +8,9 @@ Se identificaron 2 advertencias en la categoría de Rendimiento, agrupadas en un
 ### Recursos No Utilizados
 Lint señaló la presencia de referencias inutilizadas en los archivos _colores.xml_ y _strings.xml_. Se procedió a eliminar estos elementos no empleados.
 
-Además, se detectó una advertencia en la categoría de Accesibilidad. Esta se corrigió eliminando la propiedad focusable en el XML del layout _activity_create_album_.
+![image](https://github.com/juandata-dev/Vinilos_Magnificos/assets/123519429/a5e20e61-81e5-4aee-8520-0d52bacf3149)
+
+Además, se detectó una advertencia en la categoría de Accesibilidad. Esta se corrigió eliminando la propiedad focusable en el XML del layout _fragment_album_create_.
 
 Tras identificar estos puntos, se efectuó un proceso de refactorización para mejorar estos aspectos, centrado en la eliminación de recursos no utilizados. Posteriormente, se realizó una nueva evaluación con Lint, cuyos resultados fueron los siguientes:
 
