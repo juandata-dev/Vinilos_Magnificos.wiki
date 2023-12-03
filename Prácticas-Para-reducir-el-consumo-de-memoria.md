@@ -1,10 +1,13 @@
-# Prácitas para evitar el execivo consumo de memoria
+# Prácitas para evitar el excesivo consumo de memoria
 
 ## Aplicación de Estructuras de Datos Eficientes
 
 En la sección dedicada a las optimizaciones, se optó por implementar estructuras de caché utilizando HashMap. Esta elección permitió el almacenamiento eficiente de información detallada sobre álbumes, intérpretes y coleccionistas, tipos de datos que hemos estudiado en el curso y que se caracterizan por su eficiente uso de la memoria.
 
 Para la gestión de imágenes en el desarrollo de la aplicación, se seleccionó la biblioteca _Glide_, esta biblioteca ofrece funcionalidades avanzadas para cachear tanto en memoria como en disco, simplificando considerablemente las tareas de caché y gozando de gran popularidad en la comunidad de desarrolladores.
+
+![image](https://github.com/juandata-dev/Vinilos_Magnificos/assets/123519429/85264fda-c7a3-49a0-9f7d-e13d42317fdd)
+
 
 Hemos evitado también la creación de objetos innecesarios, como aquellos declarados dentro de bucles. Utilizamos Retrofit para obtener datos del servicio 
 
